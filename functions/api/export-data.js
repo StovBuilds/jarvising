@@ -13,6 +13,11 @@ const AI_REFERRER = [
   [/(gemini|bard)\.google\.com/i, 'Gemini'], [/copilot\.microsoft\.com/i, 'Copilot'], [/chat\.mistral\.ai/i, 'Mistral'],
   [/grok\.com|x\.ai/i, 'Grok'], [/you\.com/i, 'You.com'], [/poe\.com/i, 'Poe'],
 ];
+// Every AI-assistant referral, uncapped (Jack, 30 Nov 2026: "no limits on the AI referrals anywhere").
+// The SQL pre-filters on the assistants' domains so the scan stays small with no LIMIT; assistantFor() still decides.
+const AI_REF_SQL = ['chatgpt.com', 'chat.openai.com', 'perplexity.ai', 'claude.ai', 'gemini.google.com', 'bard.google.com',
+  'copilot.microsoft.com', 'copilot.cloud.microsoft', 'chat.mistral.ai', 'grok.com', 'x.ai', 'you.com', 'poe.com']
+  .map((d) => `referrer LIKE '%${d}%' OR utm_source LIKE '%${d}%'`).join(' OR ');
 function assistantFor(referrer, utm) {
   for (const [re, name] of AI_REFERRER) if (re.test(referrer) || re.test(utm)) return name;
   return null;
@@ -79,7 +84,7 @@ export async function onRequestGet({ request, env }) {
     q(`SELECT json_extract(props,'$.host') AS host, json_extract(props,'$.url') AS url, COUNT(*) AS clicks FROM site_events WHERE ts>=? AND ts<? AND type='outbound_click' GROUP BY host, url ORDER BY clicks DESC LIMIT 50`, since, until),
     q(`SELECT json_extract(props,'$.depth') AS depth, COUNT(*) AS count FROM site_events WHERE ts>=? AND ts<? AND type='scroll' GROUP BY depth ORDER BY depth`, since, until),
     q(`SELECT COUNT(*) AS n, AVG(json_extract(props,'$.seconds')) AS avg_seconds, AVG(json_extract(props,'$.max_depth')) AS avg_max_depth FROM site_events WHERE ts>=? AND ts<? AND type='page_leave'`, since, until),
-    q(`SELECT ts, path, referrer, utm_source FROM site_events WHERE ts>=? AND ts<? AND type='pageview' AND (referrer<>'' OR utm_source<>'') ORDER BY ts DESC LIMIT 500`, since, until),
+    q(`SELECT ts, path, referrer, utm_source FROM site_events WHERE ts>=? AND ts<? AND type='pageview' AND (${AI_REF_SQL}) ORDER BY ts DESC`, since, until),
     // Calls to action: entry cards on the home page, "open the live piece" links.
     q(`SELECT json_extract(props,'$.target') AS target, json_extract(props,'$.from') AS from_kind, COUNT(*) AS clicks FROM site_events WHERE ts>=? AND ts<? AND type='cta_click' GROUP BY target, from_kind ORDER BY clicks DESC LIMIT 50`, since, until),
     // Kiosk (exhibition) boots of the live piece, kept apart from web visits.
@@ -95,7 +100,7 @@ export async function onRequestGet({ request, env }) {
   const ai_referrals = aiRefs
     .map((r) => ({ assistant: assistantFor(r.referrer, r.utm_source), ts: r.ts, path: r.path, referrer: r.referrer, utm_source: r.utm_source }))
     .filter((r) => r.assistant)
-    .slice(0, 200);
+    ;
   const t = totals[0] || {};
   const engagedByDate = new Map(engagedDaily.map((r) => [r.date, Number(r.engaged_sessions || 0)]));
   const analytics = {
