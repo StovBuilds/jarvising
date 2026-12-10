@@ -8,7 +8,7 @@ const tpl = readFileSync('mcp-server/index.html', 'utf8');
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const origin = 'https://jarvising.com', url = `${origin}/who-we-are/`;
 const title = `Who we are: ${wwa.org.name} · Jarvising`;
-const desc = `Jarvising is run by ${wwa.org.name}, a London software studio. What the studio does, and the ${wwa.count} projects it runs.`;
+const desc = `Jarvising is run by ${wwa.org.name}, a London software studio. What the studio does, and the ${wwa.count} projects it runs, each with a line on what it does.`;
 const projects = wwa.sections.flatMap(s => s.projects);
 const graph = {
   '@context': 'https://schema.org',
