@@ -1,18 +1,19 @@
 {
   "_about": "Copied from ~/registry/identity.json by ~/bin/identity.mjs sync. Do not edit here: edit the registry and re-sync.",
   "schema": "identity/1",
-  "built": "2026-11-17",
+  "built": "2026-12-19",
   "org": {
     "id": "https://adaptprogressevolve.com/#organization",
     "name": "Adapt Progress Evolve",
     "legalName": "Adapt Progress Evolve Limited",
     "alternateName": [
+      "AI by APE",
       "Adapt Progress Evolve",
       "adaptprogressevolve.com"
     ],
     "url": "https://adaptprogressevolve.com",
     "logo": "https://adaptprogressevolve.com/logo-512.png",
-    "description": "A UK software studio that builds and operates its own digital products, run day-to-day by a fleet of specialised Claude AI agents with human direction.",
+    "description": "AI studio for UK small businesses: AI consultancy and implementation, websites, SEO and AI visibility.",
     "email": "hello@adaptprogressevolve.com",
     "areaServed": "GB",
     "foundingDate": "2016-03-07",
@@ -20,6 +21,8 @@
     "companiesHouseUrl": "https://find-and-update.company-information.service.gov.uk/company/10047328",
     "registeredIn": "England and Wales",
     "vatID": "GB362654684",
+    "telephone": "+447541145253",
+    "telephoneDisplay": "07541 145253",
     "address": {
       "streetAddress": "5 Brayford Square",
       "addressLocality": "London",
@@ -60,15 +63,26 @@
     "sameAsExtra": [
       "https://github.com/StovBuilds",
       "https://i.hilyt.it/ape",
-      "https://find-and-update.company-information.service.gov.uk/company/10047328"
+      "https://find-and-update.company-information.service.gov.uk/company/10047328",
+      "https://www.google.com/maps?cid=3152567898500943430"
     ],
+    "googleBusiness": {
+      "name": "AI By Ape",
+      "cid": "3152567898500943430",
+      "placeId": "ChIJa-sInhFmIkQRRs5y-MwrwCs",
+      "kgmid": "/g/11p2rcg3lk",
+      "mapsUrl": "https://www.google.com/maps?cid=3152567898500943430",
+      "reviewsUrl": "https://search.google.com/local/reviews?placeid=ChIJa-sInhFmIkQRRs5y-MwrwCs",
+      "writeReviewUrl": "https://search.google.com/local/writereview?placeid=ChIJa-sInhFmIkQRRs5y-MwrwCs",
+      "note": "Service-area profile (no public address). Found 14 Dec 2026 from Jack's share link via DataForSEO Maps. Category on Google: Computer consultant."
+    },
     "knowsAbout": [
+      "AI consultancy",
+      "AI implementation",
       "AI agent development",
-      "MVP development",
-      "SaaS product development",
-      "Three.js and WebGL",
-      "venture building",
-      "SEO and generative engine optimisation"
+      "Website design and development",
+      "SEO",
+      "Generative engine optimisation and AI visibility"
     ],
     "foundingDateText": "7 March 2016",
     "location": "London, United Kingdom",
@@ -79,8 +93,14 @@
     "jack": {
       "id": "https://jstov.uk/#person",
       "name": "Jack Stovell",
+      "givenName": "Jack",
+      "familyName": "Stovell",
+      "alternateName": [
+        "StovBuilds"
+      ],
       "url": "https://jstov.uk",
       "jobTitle": "Founder",
+      "description": "Jack Stovell is the London founder of AI by APE, an AI agency building AI agents and websites for UK small businesses. He builds in public as StovBuilds.",
       "worksFor": "ape",
       "profile": "https://i.hilyt.it/jack",
       "socials": [
@@ -116,7 +136,8 @@
         }
       ],
       "sameAsExtra": [
-        "https://i.hilyt.it/jack"
+        "https://i.hilyt.it/jack",
+        "https://www.instagram.com/jstovell"
       ]
     }
   },
@@ -128,7 +149,7 @@
       "status": "live",
       "statusSince": "2026-10-03",
       "public": true,
-      "oneLiner": "Free short AI courses for people who don't code: 3 to 6 lessons, the exact prompts, and a finished thing at the end.",
+      "oneLiner": "Short AI courses for people who don't code: 3 to 6 lessons, the exact prompts, and a finished thing at the end.",
       "icon": "https://aiguideson.com/apple-touch-icon.png",
       "ogImage": "https://aiguideson.com/og/default.png",
       "owner": "ape",
@@ -201,8 +222,8 @@
       "slug": "chartsmade",
       "name": "Chartsmade",
       "url": "https://chartsmade.com",
-      "status": "live",
-      "statusSince": "2026-10-19",
+      "status": "paused",
+      "statusSince": "2026-12-19",
       "public": true,
       "oneLiner": "Turns a table, a CSV, a spreadsheet or a sentence into a finished chart you share as a live embed, PNG or SVG.",
       "icon": "https://chartsmade.com/apple-touch-icon.png",
@@ -258,8 +279,8 @@
       "slug": "decksmade",
       "name": "Decksmade",
       "url": "https://decksmade.com",
-      "status": "live",
-      "statusSince": "2026-10-19",
+      "status": "paused",
+      "statusSince": "2026-12-19",
       "public": true,
       "oneLiner": "Turns a report, a spreadsheet or an old deck into a designed presentation. Every number on a slide comes from your file, and you can check each one.",
       "icon": "https://decksmade.com/apple-touch-icon.png",
@@ -446,8 +467,8 @@
       "slug": "lookgoodtools",
       "name": "Look Good Tools",
       "url": "https://lookgoodtools.com",
-      "status": "live",
-      "statusSince": "2026-10-19",
+      "status": "paused",
+      "statusSince": "2026-12-19",
       "public": true,
       "oneLiner": "Makes charts and slide decks look good in your own brand: Chartsmade and Decksmade, with one login and one credit wallet.",
       "icon": "https://lookgoodtools.com/apple-touch-icon.png",
@@ -468,7 +489,7 @@
       "status": "live",
       "statusSince": "2026-10-21",
       "public": true,
-      "oneLiner": "Free daily news sentiment for every FTSE 100 company: it reads the UK business news each morning and scores every story's tone.",
+      "oneLiner": "Free daily news tone for every FTSE 350 company: it reads the UK business news each morning and scores each story from −10 to +10.",
       "icon": "https://marketframe.app/apple-touch-icon.png",
       "ogImage": "https://marketframe.app/og.png",
       "owner": "ape",
