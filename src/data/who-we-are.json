@@ -1,6 +1,6 @@
 {
   "_generated": "by ~/bin/who-we-are.mjs from ~/registry/public.json + who-we-are.copy.json. Do not edit by hand: re-run it.",
-  "registry_generated": "2026-11-16",
+  "registry_generated": "2026-12-19",
   "org": {
     "name": "Adapt Progress Evolve",
     "legalName": "Adapt Progress Evolve Limited",
@@ -113,7 +113,7 @@
           "slug": "aiguideson",
           "name": "AI Guides On",
           "url": "https://aiguideson.com",
-          "description": "Free short AI courses for people who don't code: 3 to 6 lessons, the exact prompts, and a finished thing at the end."
+          "description": "Short AI courses for people who don't code: 3 to 6 lessons, the exact prompts, and a finished thing at the end."
         },
         {
           "slug": "isthereathing",
@@ -153,36 +153,13 @@
       ]
     },
     {
-      "title": "Charts and decks",
-      "projects": [
-        {
-          "slug": "lookgoodtools",
-          "name": "Look Good Tools",
-          "url": "https://lookgoodtools.com",
-          "description": "Makes charts and slide decks look good in your own brand: Chartsmade and Decksmade, with one login and one credit wallet."
-        },
-        {
-          "slug": "chartsmade",
-          "name": "Chartsmade",
-          "url": "https://chartsmade.com",
-          "description": "Turns a table, a CSV, a spreadsheet or a sentence into a finished chart you share as a live embed, PNG or SVG."
-        },
-        {
-          "slug": "decksmade",
-          "name": "Decksmade",
-          "url": "https://decksmade.com",
-          "description": "Turns a report, a spreadsheet or an old deck into a designed presentation. Every number on a slide comes from your file, and you can check each one."
-        }
-      ]
-    },
-    {
       "title": "Data you can search",
       "projects": [
         {
           "slug": "marketframe",
           "name": "MarketFrame",
           "url": "https://marketframe.app",
-          "description": "Free daily news sentiment for every FTSE 100 company: it reads the UK business news each morning and scores every story's tone."
+          "description": "Free daily news tone for every FTSE 350 company: it reads the UK business news each morning and scores each story from −10 to +10."
         },
         {
           "slug": "ukspend",
@@ -246,5 +223,5 @@
       ]
     }
   ],
-  "count": 29
+  "count": 26
 }
