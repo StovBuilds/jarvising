@@ -140,7 +140,8 @@
   }
 }</code></pre>
 <h2>What we record</h2>
-<p>When a tool is called, we may count it: which tool, whether it worked, and a rough label for the kind of client (Claude, ChatGPT, Cursor and so on). We don't store what you searched for, which pages you asked for, your IP address or anything else about you.</p>
+<p>When a tool is called, we may count it. For each call we store the time, which tool it was, whether it worked, a rough label for the kind of client (Claude, ChatGPT, Cursor and so on) and the country the request came from, as reported by Cloudflare, our hosting provider.</p>
+<p>We don't store what you searched for, which pages you asked for, your IP address or your client's user agent.</p>
 <h2>Other machine-readable files</h2>
 <ul><li><a href="https://jarvising.com/llms.txt">llms.txt</a>: a plain-text map of the site for AI tools.</li><li><a href="https://jarvising.com/.well-known/mcp.json">MCP discovery card</a>: the server's address, transport and tools as JSON.</li><li><a href="https://jarvising.com/sitemap.xml">Sitemap</a>: every public page, with last-modified dates. The MCP server indexes exactly these pages.</li></ul>
     </div>
