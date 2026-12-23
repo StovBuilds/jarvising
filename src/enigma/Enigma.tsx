@@ -1314,7 +1314,8 @@ const CSS = `
   .en-keys button { width: 26px; height: 26px; font-size: 11px; }
   .en-series, .en-cta { display: none; }
   .en-readout { top: 24px; right: 18px; }
-  .en-escape { top: 22px; left: unset; right: 60px; }
+  /* Its own line under the readout: side by side they printed over each other. */
+  .en-escape { top: 46px; left: unset; right: 18px; }
   .en-hint { display: none; }
   .en-controls { right: 12px; }
   .en-windows label { display: none; }
